@@ -4938,3 +4938,12 @@ body {
   line-height: 1;
   white-space: nowrap;
 }
+
+/* Hero Rings Glowing Animation (Universal Transparency on local and production) */
+#heroRingsCanvas {
+  mix-blend-mode: screen !important;
+  pointer-events: none;
+}
+#heroRingsVid {
+  mix-blend-mode: screen !important;
+}

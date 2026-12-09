@@ -12,3 +12,6 @@ test_*.png
 thumb_*.png
 slice_*.png
 *.tmp
+__pycache__/
+homepage_complete_client_package/
+sanciti-ai-homepage-complete.zip
